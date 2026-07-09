@@ -1,3 +1,14 @@
 # Pix Agent
 .pi/
 .pi-lens/
+
+# secrets
+.env
+
+# artifacts
+traces/
+data/
+*.log
+
+# deps
+node_modules/
